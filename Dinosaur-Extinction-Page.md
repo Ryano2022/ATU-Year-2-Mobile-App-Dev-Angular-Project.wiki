@@ -1,0 +1,1 @@
+Nothing fancy on this page, just an image and an explanation of how the dinosaurs went extinct. Filler page for project requirements.
